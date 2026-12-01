@@ -4,7 +4,7 @@ I'm a 2nd-year AI & Data Science engineering student at MS Ramaiah Institute of 
 
 Currently building **Repontel**, a tool that analyzes GitHub repositories and extracts useful project insights.
 
-I'm currently learning **DSA with Python, AWS/Cloud, FastAPI, AI/ML, and Git/GitHub**.
+I'm currently learning **DSA with C++, AWS/Cloud, FastAPI, AI/ML, and Git/GitHub**.
 
 My areas of interest include **AI/ML, Data Science, Backend Development, Cloud Computing, and Open Source**.
 
